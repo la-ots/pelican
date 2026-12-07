@@ -249,7 +249,7 @@ function getSearchQueryAndPage() {
 }
 
 function buildSearchIndex() {
-  const links = document.querySelectorAll(".sidebar-menu .sidebar-nav-item");
+  const links = document.querySelectorAll("a[data-search-excerpt]");
   const uniqueByPath = new Map();
 
   links.forEach((link) => {
@@ -671,7 +671,7 @@ function renderSearchResults(results, query, page, perPage) {
 }
 
 function syncSearchInputsWithQuery(query) {
-  const inputs = document.querySelectorAll('form[data-site-search] input[name="q"]');
+  const inputs = document.querySelectorAll("[data-site-search-input]");
   inputs.forEach((input) => {
     input.value = query;
   });
