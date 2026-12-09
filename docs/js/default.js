@@ -687,6 +687,14 @@ function initializeSearchPage() {
   const index = buildSearchIndex();
   const results = searchIndex(index, query);
   renderSearchResults(results, query, page, perPage);
+
+  if (query) {
+    const resultsHeading = document.querySelector(".search-results-heading");
+    if (resultsHeading) {
+      resultsHeading.setAttribute("tabindex", "-1");
+      resultsHeading.focus();
+    }
+  }
 }
 
 initializeSearchPage();
