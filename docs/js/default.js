@@ -462,7 +462,6 @@ function renderSearchPagination(
   const form = document.createElement("form");
   form.setAttribute("action", "/search/");
   form.className = "search-results-per-page-form";
-  form.addEventListener("submit", (event) => event.preventDefault());
 
   const label = document.createElement("label");
   label.className = "visually-hidden";
