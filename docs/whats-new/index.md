@@ -20,7 +20,7 @@ We’re continually improving Pelican. The following changes are listed by the d
 
 Adds bug fixes for:
 
-- [App Screen](/components/app-screen/) page names not being shown in certain conditions
+- Corrects some page names not being shown on [App Screen](/components/app-screen/) in certain conditions
 - Matches [Breadcrumbs’](/components/breadcrumbs/) sample strings in documentation to Figma library
 - Changes [Table Striped](/components/table-striped) and [Table Scrollable](/components/table-scrollable) headers, row, IDs, and scope attributes to be more generic and reusable
 - Adds clarification on [Content Container](/components/content-container/) about this component vs the Bootstrap container classes
