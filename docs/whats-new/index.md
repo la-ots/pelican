@@ -18,13 +18,11 @@ We’re continually improving Pelican. The following changes are listed by the d
 
 ## 2.4.2: December 10, 2026
 
-Adds bug fixes for:
-
 - Corrects some page names not being shown on [App Screen](/components/app-screen/) in certain conditions
 - Matches [Breadcrumbs’](/components/breadcrumbs/) sample strings in documentation to Figma library
-- Changes [Table Striped](/components/table-striped) and [Table Scrollable](/components/table-scrollable) headers, row, IDs, and scope attributes to be more generic and reusable
+- Changes [Table Striped](/components/table-striped) and [Table Scrollable](/components/table-scrollable) attributes such as header, scope, row, and IDs to be more generic and reusable
 - Adds clarification on [Content Container](/components/content-container/) about this component vs the Bootstrap container classes
-- CSS padding and spacing in some components
+- Fixes CSS padding and spacing in [Button Container](/components/button-container/), [Content Container](/components/content-container/), and [Form Section Header](/form-controls/form-section-header/)
 
 ## 2.4.1: November 4, 2026
 
