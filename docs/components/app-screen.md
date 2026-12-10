@@ -71,10 +71,10 @@ The Topbar goes inside of the `class="page-content"`. The Topbar contains a hamb
 <!-- topbar -->
 <div id="wrapper-topbar" class="wrapper-topbar bg-black text-white">
   <p class="m-0 fw-bold order-lg-2 me-auto">
-    <a href="#" class="d-md-none text-white text-decoration-none" tabindex="2">
+    <a href="#" class="text-white text-decoration-none" tabindex="2">
       <span class="d-md-none">Digital Product Name</span>
+      <span class="d-none d-md-inline">Current Page Title</span>
     </a>
-    <span class="d-none d-md-inline">Current Page Title</span>
   </p>
   <button
     id="sidebar-button"

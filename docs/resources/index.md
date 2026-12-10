@@ -30,8 +30,7 @@ eleventyNavigation:
 ## Color Contrast
 
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-- [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
-- [Dyslexia Friendly Style Guide](https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide)
+- [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
 ## Design Resources
 
