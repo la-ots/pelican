@@ -16,6 +16,17 @@ You can help improve Pelican. Visit the [Feedback Page](/feedback) to learn how 
 
 We’re continually improving Pelican. The following changes are listed by the date we completed each change.
 
+## 2.4.1: December 10, 2026
+
+Adds bug fixes for:
+
+- [App Screen](/components/app-screen/) page names not being shown in certain conditions
+- Matches [Breadcrumbs’](/components/breadcrumbs/) sample strings in documentation to Figma library
+- Changes [Table Striped](/components/table-striped) and [Table Scrollable](/components/table-scrollable) headers, row, IDs, and scope attributes to be more generic and reusable
+- Adds clarification on [Content Container](/components/content-container/) about this component vs the Bootstrap container classes
+- CSS padding and spacing in some components
+- Added video training resources for designers and developers on [Training and Resources](/resources-training/)
+
 ## 2.4.0: September 28, 2026
 
 - Adds an [Autocomplete input example](/form-controls/autocomplete/) with namespaced default JS/CSS support and updated option styling

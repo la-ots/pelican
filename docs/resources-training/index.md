@@ -1,14 +1,23 @@
 ---
-title: Resources
+title: Training and Resources
 summary: Here are some of the resources to help you create digital products.
 tags: resources
 layout: guide
 index: true
 eleventyNavigation:
-  key: Resources
-  title: Resources
+  key: Training and Resources
+  title: Training and Resources
   order: 15
 ---
+
+## Training
+
+- Designers
+  - [Figma Files](https://www.figma.com/design/eIZP7lcU5eTWQ2mDjiiQlO/Pelican-2-Training?node-id=43-11017&t=hVBdzJd7RsH8rCZB-1) (internal accounts only)
+  - [Designers’ Training on YouTube](https://www.youtube.com/playlist?list=PLG3wllNC51bA)
+- Training for Developers
+  - [Figma Files](https://www.figma.com/design/eIZP7lcU5eTWQ2mDjiiQlO/Pelican-2-Training?node-id=43-11017&t=hVBdzJd7RsH8rCZB-1) (internal accounts only)
+  - [Developers’ Training on YouTube](https://www.youtube.com/playlist?list=PLFQzQNZehZ_Q)
 
 ## Accessibility Guides
 
@@ -30,8 +39,7 @@ eleventyNavigation:
 ## Color Contrast
 
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-- [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
-- [Dyslexia Friendly Style Guide](https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide)
+- [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
 ## Design Resources
 
