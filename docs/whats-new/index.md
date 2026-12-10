@@ -25,7 +25,6 @@ Adds bug fixes for:
 - Changes [Table Striped](/components/table-striped) and [Table Scrollable](/components/table-scrollable) headers, row, IDs, and scope attributes to be more generic and reusable
 - Adds clarification on [Content Container](/components/content-container/) about this component vs the Bootstrap container classes
 - CSS padding and spacing in some components
-- Added video training resources for designers and developers on [Training and Resources](/resources-training/)
 
 ## 2.4.0: September 28, 2026
 

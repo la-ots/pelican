@@ -1,23 +1,14 @@
 ---
-title: Training and Resources
+title: Resources
 summary: Here are some of the resources to help you create digital products.
 tags: resources
 layout: guide
 index: true
 eleventyNavigation:
-  key: Training and Resources
-  title: Training and Resources
+  key: Resources
+  title: Resources
   order: 15
 ---
-
-## Training
-
-- Designers
-  - [Figma Files](https://www.figma.com/design/eIZP7lcU5eTWQ2mDjiiQlO/Pelican-2-Training?node-id=43-11017&t=hVBdzJd7RsH8rCZB-1) (internal accounts only)
-  - [Designers’ Training on YouTube](https://www.youtube.com/playlist?list=PLG3wllNC51bA)
-- Training for Developers
-  - [Figma Files](https://www.figma.com/design/eIZP7lcU5eTWQ2mDjiiQlO/Pelican-2-Training?node-id=43-11017&t=hVBdzJd7RsH8rCZB-1) (internal accounts only)
-  - [Developers’ Training on YouTube](https://www.youtube.com/playlist?list=PLFQzQNZehZ_Q)
 
 ## Accessibility Guides
 
